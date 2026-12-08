@@ -1,10 +1,6 @@
 # Lab Report — Chapter 6: Breadth-First Search
 
-*Complete both sections and commit this file with your code.*
-
 ## Test Results
-
-*Paste your output for all three searches — reachable, distance, and full path.*
 
 ```
 True
