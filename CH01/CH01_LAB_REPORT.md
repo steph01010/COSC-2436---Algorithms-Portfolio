@@ -1,11 +1,8 @@
 # Lab Report — Chapter 1: Binary Search
 
-*Complete both sections and commit this file with your code.*
-
 ## Test Results
 
-*Paste your printed step counts and describe what your growth chart shows.*
-```text
+```
 9
 10 
 9 
