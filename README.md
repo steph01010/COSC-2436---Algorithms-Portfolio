@@ -12,11 +12,15 @@ A semester-long collection of 12 chapter labs covering data structures and algor
 COSC 2436 - Programming Fundamentals III  
 Fall 2026
 
+---
+
 ## Project Description
 
 This portfolio brings together the 12 chapter labs completed throughout COSC 2436. The goal of the semester was to learn about different algorithms and data structures, understand how they work, and become familiar with how they can be used to solve programming problems.
 
 Throughout the course, we explored different approaches to problem-solving and practiced implementing algorithms in Python. Each lab provided an opportunity to apply what we learned, test our solutions, and better understand the concepts behind each algorithm.
+
+---
 
 ## Repository Structure
 
@@ -39,6 +43,8 @@ The repository is organized into 12 folders, with each folder representing a cha
 
 Each chapter folder contains the program files from the original lab and a `CHxx_LAB_REPORT.md` file with the test results and written reflections.
 
+---
+
 ## How to Run a Lab
 
 Each chapter contains a standalone Python program. To run a lab, open a terminal, navigate to the chapter folder, and execute the main Python file.
@@ -51,6 +57,8 @@ python3 main.py
 ```
 
 To run a different lab, replace `CH01` with the folder name of the chapter you want to run.
+
+---
 
 ## Requirements
 
@@ -73,5 +81,3 @@ All other chapters use Python's standard library and do not require additional p
 **Subject:** Data Structures and Algorithms  
 **Semester:** Fall 2026  
 **Reference Book:** *Grokking Algorithms (2nd Edition)* by Aditya Bhargava
-
-
